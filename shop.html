@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop - FurniCraft</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#f6f4f1;color:#2d2a26;font-family:'Poppins',Arial,sans-serif;line-height:1.6}
+header{background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.08);position:sticky;top:0;z-index:100}
+.navbar{max-width:1180px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:16px 24px;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;font-size:28px;font-weight:700;color:#7a5132;text-decoration:none;white-space:nowrap}
+.logo-mark{width:38px;height:38px;display:inline-grid;place-items:center;background:#7a5132;color:#fff;border-radius:8px;font-size:15px;letter-spacing:0}
+.nav-links{display:flex;gap:24px;list-style:none}
+.nav-links a{text-decoration:none;color:#2d2a26;font-weight:600;transition:.2s}
+.nav-links a:hover,.nav-links .active{color:#7a5132}
+.page-hero{background:#2d2a26;color:#fff;padding:64px 24px}
+.page-hero div,.filters,.products{max-width:1180px;margin:auto}
+.page-hero h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.15}
+.page-hero p{max-width:620px;margin-top:12px;color:#eee}
+.filters{padding:30px 24px 10px;display:flex;gap:15px;flex-wrap:wrap}
+.filters input,.filters select{padding:12px;width:230px;border:1px solid #ccc;border-radius:6px;font:inherit;background:#fff}
+.products{padding:28px 24px 58px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.card{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 2px 14px rgba(0,0,0,.08);transition:.2s}
+.card:hover{transform:translateY(-4px)}
+.card img{width:100%;height:220px;object-fit:cover;display:block}
+.card-content{padding:18px}
+.card h3{margin-bottom:8px}
+.price{font-size:20px;font-weight:700;color:#7a5132;margin:12px 0}
+.card button{width:100%;padding:11px;border:none;background:#1f1d1a;color:#fff;font-weight:600;cursor:pointer;border-radius:5px}
+.empty{display:none;max-width:1180px;margin:0 auto 50px;padding:0 24px;color:#665f57}
+footer{background:#1f1d1a;color:#fff;text-align:center;padding:22px;margin-top:20px}
+@media(max-width:760px){.navbar{flex-direction:column;align-items:flex-start}.nav-links{width:100%;gap:12px;flex-wrap:wrap}.filters input,.filters select{width:100%}}
+</style>
+</head>
+<body>
+<header>
+<nav class="navbar">
+<a class="logo" href="index.html"><span class="logo-mark">FC</span>FurniCraft</a>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a class="active" href="shop.html">Shop</a></li>
+<li><a href="categories.html">Categories</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<section class="page-hero">
+<div>
+<h1>Shop Furniture</h1>
+<p>Search and filter sofas, chairs, tables, lamps, mirrors, and wardrobes.</p>
+</div>
+</section>
+
+<section class="filters">
+<input type="text" id="search" placeholder="Search furniture...">
+<select id="category">
+<option value="all">All Categories</option>
+<option value="Sofa">Sofa</option>
+<option value="Chair">Chair</option>
+<option value="Table">Table</option>
+<option value="Lamp">Lamp</option>
+<option value="Mirror">Mirror</option>
+<option value="Wardrobe">Wardrobe</option>
+<option value="Bed">Bed</option>
+<option value="Bookshelf">Bookshelf</option>
+<option value="TV Unit">TV Unit</option>
+<option value="Desk">Desk</option>
+</select>
+<select id="priceRange">
+<option value="all">All Prices</option>
+<option value="0-5000">Under Rs 5,000</option>
+<option value="5000-10000">Rs 5,000 - Rs 10,000</option>
+<option value="10000-15000">Rs 10,000 - Rs 15,000</option>
+<option value="15000-999999">Above Rs 15,000</option>
+</select>
+</section>
+
+<section class="products" id="products">
+<article class="card" data-category="Sofa" data-price="12999">
+<img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600" alt="Luxury Sofa">
+<div class="card-content"><h3>Luxury Sofa</h3><p>Comfortable leather sofa</p><div class="price">Rs 12,999</div><button>Add To Cart</button></div>
+</article>
+<article class="card" data-category="Chair" data-price="4999">
+<img src="https://images.unsplash.com/photo-1519947486511-46149fa0a254?w=600" alt="Wooden Chair">
+<div class="card-content"><h3>Wooden Chair</h3><p>Premium oak wood chair</p><div class="price">Rs 4,999</div><button>Add To Cart</button></div>
+</article>
+<article class="card" data-category="Table" data-price="8999">
+<img src="https://images.unsplash.com/photo-1604578762246-41134e37f9cc?w=600" alt="Dining Table">
+<div class="card-content"><h3>Dining Table</h3><p>Modern dining table</p><div class="price">Rs 8,999</div><button>Add To Cart</button></div>
+</article>
+<article class="card" data-category="Lamp" data-price="2499">
+<img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=600" alt="Designer Lamp">
+<div class="card-content"><h3>Designer Lamp</h3><p>Modern decorative lamp</p><div class="price">Rs 2,499</div><button>Add To Cart</button></div>
+</article>
+<article class="card" data-category="Mirror" data-price="3299">
+<img src="https://images.unsplash.com/photo-1585412727339-54e4bae3bbf9?w=600" alt="Wall Mirror">
+<div class="card-content"><h3>Round Wall Mirror</h3><p>Elegant mirror for living rooms</p><div class="price">Rs 3,299</div><button>Add To Cart</button></div>
+</article>
+<article class="card" data-category="Wardrobe" data-price="15999">
+<img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=600" alt="Bedroom Wardrobe">
+<div class="card-content"><h3>Bedroom Wardrobe</h3><p>Spacious wooden wardrobe</p><div class="price">Rs 15,999</div><button>Add To Cart</button></div>
+</article>
+<article class="card" data-category="Bed" data-price="18499">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600" alt="Queen Bed">
+<div class="card-content"><h3>Queen Storage Bed</h3><p>Comfortable bed with storage</p><div class="price">Rs 18,499</div><button>Add To Cart</button></div>
+</article>
+<article class="card" data-category="Bookshelf" data-price="6499">
+<img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=600" alt="Bookshelf">
+<div class="card-content"><h3>Open Bookshelf</h3><p>Display shelf for books and decor</p><div class="price">Rs 6,499</div><button>Add To Cart</button></div>
+</article>
+<article class="card" data-category="TV Unit" data-price="10999">
+<img src="https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?w=600" alt="TV Unit">
+<div class="card-content"><h3>Modern TV Unit</h3><p>Low console with clean storage</p><div class="price">Rs 10,999</div><button>Add To Cart</button></div>
+</article>
+<article class="card" data-category="Desk" data-price="9499">
+<img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=600" alt="Study Desk">
+<div class="card-content"><h3>Study Desk</h3><p>Simple work desk for home offices</p><div class="price">Rs 9,499</div><button>Add To Cart</button></div>
+</article>
+</section>
+<p class="empty" id="emptyMessage">No products found. Try another search or category.</p>
+</main>
+
+<footer>
+<p>Copyright 2026 FurniCraft. All rights reserved.</p>
+</footer>
+
+<script>
+const searchInput=document.getElementById("search");
+const categorySelect=document.getElementById("category");
+const priceRangeSelect=document.getElementById("priceRange");
+const emptyMessage=document.getElementById("emptyMessage");
+
+function filterProducts(){
+const cards=document.querySelectorAll(".card");
+let visibleCount=0;
+
+cards.forEach(function(card){
+const title=card.querySelector("h3").textContent.toLowerCase();
+const details=card.querySelector("p").textContent.toLowerCase();
+const searchValue=searchInput.value.trim().toLowerCase();
+const productPrice=Number(card.dataset.price);
+const categoryMatch=categorySelect.value==="all"||card.dataset.category===categorySelect.value;
+const searchMatch=title.includes(searchValue)||details.includes(searchValue);
+let priceMatch=true;
+
+if(priceRangeSelect.value!=="all"){
+const range=priceRangeSelect.value.split("-");
+const minPrice=Number(range[0]);
+const maxPrice=Number(range[1]);
+priceMatch=productPrice>=minPrice&&productPrice<=maxPrice;
+}
+
+if(categoryMatch&&searchMatch&&priceMatch){
+card.style.display="block";
+visibleCount++;
+}else{
+card.style.display="none";
+}
+});
+
+emptyMessage.style.display=visibleCount===0?"block":"none";
+}
+
+searchInput.addEventListener("input",filterProducts);
+categorySelect.addEventListener("change",filterProducts);
+priceRangeSelect.addEventListener("change",filterProducts);
+</script>
+</body>
+</html>

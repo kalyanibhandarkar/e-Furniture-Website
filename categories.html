@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Categories - FurniCraft</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#f6f4f1;color:#2d2a26;font-family:'Poppins',Arial,sans-serif;line-height:1.6}
+header{background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.08);position:sticky;top:0;z-index:100}
+.navbar{max-width:1180px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:16px 24px;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;font-size:28px;font-weight:700;color:#7a5132;text-decoration:none;white-space:nowrap}
+.logo-mark{width:38px;height:38px;display:inline-grid;place-items:center;background:#7a5132;color:#fff;border-radius:8px;font-size:15px;letter-spacing:0}
+.nav-links{display:flex;gap:24px;list-style:none}
+.nav-links a{text-decoration:none;color:#2d2a26;font-weight:600}.nav-links a:hover,.nav-links .active{color:#7a5132}
+.page-hero{background:#2d2a26;color:#fff;padding:64px 24px}.page-hero div,.grid{max-width:1180px;margin:auto}
+.page-hero h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.15}.page-hero p{max-width:620px;margin-top:12px;color:#eee}
+.grid{padding:46px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}
+.category-card{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 2px 14px rgba(0,0,0,.08)}
+.category-card img{width:100%;height:220px;object-fit:cover;display:block}.category-card div{padding:18px}
+.category-card h3{margin-bottom:7px}.category-card a{display:inline-block;margin-top:12px;color:#7a5132;font-weight:700;text-decoration:none}
+footer{background:#1f1d1a;color:#fff;text-align:center;padding:22px;margin-top:20px}
+@media(max-width:760px){.navbar{flex-direction:column;align-items:flex-start}.nav-links{width:100%;gap:12px;flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header>
+<nav class="navbar">
+<a class="logo" href="index.html"><span class="logo-mark">FC</span>FurniCraft</a>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="shop.html">Shop</a></li>
+<li><a class="active" href="categories.html">Categories</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<section class="page-hero">
+<div>
+<h1>Furniture Categories</h1>
+<p>Browse our complete product range, including the new mirror and wardrobe collections.</p>
+</div>
+</section>
+<section class="grid">
+<article class="category-card"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600" alt="Sofas"><div><h3>Sofas</h3><p>Soft, stylish seating for family rooms.</p><a href="shop.html">Shop Sofas</a></div></article>
+<article class="category-card"><img src="https://images.unsplash.com/photo-1519947486511-46149fa0a254?w=600" alt="Chairs"><div><h3>Chairs</h3><p>Dining, accent, and reading chairs.</p><a href="shop.html">Shop Chairs</a></div></article>
+<article class="category-card"><img src="https://images.unsplash.com/photo-1604578762246-41134e37f9cc?w=600" alt="Tables"><div><h3>Tables</h3><p>Dining tables, coffee tables, and side tables.</p><a href="shop.html">Shop Tables</a></div></article>
+<article class="category-card"><img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=600" alt="Lamps"><div><h3>Lamps</h3><p>Warm lighting for bedrooms and living rooms.</p><a href="shop.html">Shop Lamps</a></div></article>
+<article class="category-card"><img src="https://images.unsplash.com/photo-1585412727339-54e4bae3bbf9?w=600" alt="Mirrors"><div><h3>Mirrors</h3><p>Wall, dressing, and decorative mirrors.</p><a href="shop.html">Shop Mirrors</a></div></article>
+<article class="category-card"><img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=600" alt="Wardrobes"><div><h3>Wardrobes</h3><p>Bedroom storage with clean modern finishes.</p><a href="shop.html">Shop Wardrobes</a></div></article>
+<article class="category-card"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600" alt="Beds"><div><h3>Beds</h3><p>Queen, king, and storage beds for restful rooms.</p><a href="shop.html">Shop Beds</a></div></article>
+<article class="category-card"><img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=600" alt="Bookshelves"><div><h3>Bookshelves</h3><p>Open and closed shelves for books and decor.</p><a href="shop.html">Shop Bookshelves</a></div></article>
+<article class="category-card"><img src="https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?w=600" alt="TV Units"><div><h3>TV Units</h3><p>Media consoles with smart living room storage.</p><a href="shop.html">Shop TV Units</a></div></article>
+<article class="category-card"><img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=600" alt="Desks"><div><h3>Desks</h3><p>Study and work desks for productive home corners.</p><a href="shop.html">Shop Desks</a></div></article>
+</section>
+</main>
+
+<footer>
+<p>Copyright 2026 FurniCraft. All rights reserved.</p>
+</footer>
+</body>
+</html>

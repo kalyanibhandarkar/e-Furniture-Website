@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - FurniCraft</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#f6f4f1;color:#2d2a26;font-family:'Poppins',Arial,sans-serif;line-height:1.6}
+header{background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.08);position:sticky;top:0;z-index:100}
+.navbar{max-width:1180px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:16px 24px;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;font-size:28px;font-weight:700;color:#7a5132;text-decoration:none;white-space:nowrap}
+.logo-mark{width:38px;height:38px;display:inline-grid;place-items:center;background:#7a5132;color:#fff;border-radius:8px;font-size:15px;letter-spacing:0}
+.nav-links{display:flex;gap:24px;list-style:none}
+.nav-links a{text-decoration:none;color:#2d2a26;font-weight:600}.nav-links a:hover,.nav-links .active{color:#7a5132}
+.page-hero{background:#2d2a26;color:#fff;padding:64px 24px}.page-hero div,.contact-wrap{max-width:1180px;margin:auto}
+.page-hero h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.15}.page-hero p{max-width:620px;margin-top:12px;color:#eee}
+.contact-wrap{padding:48px 24px;display:grid;grid-template-columns:1fr 1.4fr;gap:28px;align-items:start}
+.info,.form-box{background:#fff;border-radius:8px;box-shadow:0 2px 14px rgba(0,0,0,.08);padding:24px}
+.info h2,.form-box h2{margin-bottom:14px}.info p{margin-bottom:12px;color:#665f57}
+form{display:grid;gap:14px}input,textarea{width:100%;padding:13px;border:1px solid #ccc;border-radius:6px;font:inherit}textarea{min-height:140px;resize:vertical}
+button{padding:13px 22px;border:none;border-radius:6px;background:#7a5132;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+footer{background:#1f1d1a;color:#fff;text-align:center;padding:22px;margin-top:20px}
+@media(max-width:760px){.navbar{flex-direction:column;align-items:flex-start}.nav-links{width:100%;gap:12px;flex-wrap:wrap}.contact-wrap{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<nav class="navbar">
+<a class="logo" href="index.html"><span class="logo-mark">FC</span>FurniCraft</a>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="shop.html">Shop</a></li>
+<li><a href="categories.html">Categories</a></li>
+<li><a class="active" href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<section class="page-hero">
+<div>
+<h1>Contact Us</h1>
+<p>Have a question about furniture, delivery, or custom orders? Send us a message.</p>
+</div>
+</section>
+
+<section class="contact-wrap">
+<div class="info">
+<h2>Store Details</h2>
+<p><strong>Email:</strong> support@furnicraft.com</p>
+<p><strong>Phone:</strong> +91 XXXXXXXXXX</p>
+<p><strong>Address:</strong> 21 Telephone Square, New Delhi, India</p>
+<p><strong>Hours:</strong> Monday to Saturday, 10 AM to 7 PM</p>
+</div>
+<div class="form-box">
+<h2>Send Message</h2>
+<form>
+<input type="text" placeholder="Your name" required>
+<input type="email" placeholder="Your email" required>
+<input type="text" placeholder="Subject" required>
+<textarea placeholder="Your message" required></textarea>
+<button type="submit">Submit</button>
+</form>
+</div>
+</section>
+</main>
+
+<footer>
+<p>Copyright 2026 FurniCraft. All rights reserved.</p>
+</footer>
+</body>
+</html>

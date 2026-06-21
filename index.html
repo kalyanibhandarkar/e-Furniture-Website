@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FurniCraft Furniture Store</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#f6f4f1;
+color:#2d2a26;
+font-family:'Poppins',Arial,sans-serif;
+line-height:1.6;
+}
+
+header{
+background:#fff;
+box-shadow:0 2px 14px rgba(0,0,0,.08);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.navbar{
+max-width:1180px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:16px 24px;
+gap:20px;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:28px;
+font-weight:700;
+color:#7a5132;
+text-decoration:none;
+white-space:nowrap;
+}
+
+.logo-mark{
+width:38px;
+height:38px;
+display:inline-grid;
+place-items:center;
+background:#7a5132;
+color:#fff;
+border-radius:8px;
+font-size:15px;
+letter-spacing:0;
+}
+
+.nav-links{
+display:flex;
+gap:24px;
+list-style:none;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#2d2a26;
+font-weight:600;
+transition:.2s;
+}
+
+.nav-links a:hover,
+.nav-links .active{
+color:#7a5132;
+}
+
+.hero{
+min-height:72vh;
+background:linear-gradient(rgba(0,0,0,.42),rgba(0,0,0,.38)),url('https://images.unsplash.com/photo-1618220179428-22790b461013?w=1600') center/cover;
+display:flex;
+align-items:center;
+}
+
+.hero-content{
+max-width:1180px;
+width:100%;
+margin:auto;
+padding:70px 24px;
+color:#fff;
+}
+
+.hero-content h1{
+max-width:720px;
+font-size:clamp(2.1rem,5vw,4.4rem);
+line-height:1.12;
+margin-bottom:18px;
+}
+
+.hero-content p{
+max-width:560px;
+font-size:1.1rem;
+margin-bottom:26px;
+}
+
+.btn{
+display:inline-block;
+padding:13px 24px;
+border:none;
+background:#7a5132;
+color:#fff;
+font-size:16px;
+font-weight:600;
+text-decoration:none;
+border-radius:6px;
+cursor:pointer;
+transition:.2s;
+}
+
+.btn:hover{
+background:#5d3d25;
+}
+
+.section{
+max-width:1180px;
+margin:auto;
+padding:56px 24px;
+}
+
+.section-title{
+display:flex;
+justify-content:space-between;
+align-items:end;
+gap:18px;
+margin-bottom:26px;
+}
+
+.section-title h2{
+font-size:clamp(1.6rem,3vw,2.3rem);
+line-height:1.2;
+}
+
+.section-title p{
+max-width:520px;
+color:#665f57;
+}
+
+.categories,
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:22px;
+}
+
+.category-card,
+.card{
+background:#fff;
+border-radius:8px;
+overflow:hidden;
+box-shadow:0 2px 14px rgba(0,0,0,.08);
+}
+
+.category-card img,
+.card img{
+width:100%;
+height:210px;
+object-fit:cover;
+display:block;
+}
+
+.category-card div,
+.card-content{
+padding:18px;
+}
+
+.category-card h3,
+.card h3{
+font-size:1.1rem;
+margin-bottom:6px;
+}
+
+.price{
+font-size:20px;
+font-weight:700;
+color:#7a5132;
+margin:12px 0;
+}
+
+.card button{
+width:100%;
+padding:11px;
+border:none;
+background:#1f1d1a;
+color:#fff;
+font-weight:600;
+cursor:pointer;
+border-radius:5px;
+}
+
+.feature-band{
+background:#fff;
+}
+
+.features{
+max-width:1180px;
+margin:auto;
+padding:44px 24px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+gap:20px;
+}
+
+.feature{
+padding:20px;
+border-left:4px solid #7a5132;
+background:#faf8f5;
+}
+
+footer{
+background:#1f1d1a;
+color:#fff;
+margin-top:40px;
+}
+
+.footer-grid{
+max-width:1180px;
+margin:auto;
+padding:34px 24px;
+display:grid;
+grid-template-columns:2fr 1fr 1fr 1fr;
+gap:24px;
+}
+
+.footer-grid h2,
+.footer-grid h3{
+margin-bottom:12px;
+}
+
+.footer-grid a,
+.footer-grid p{
+display:block;
+color:#ddd;
+text-decoration:none;
+margin-bottom:7px;
+}
+
+.copyright{
+border-top:1px solid rgba(255,255,255,.12);
+text-align:center;
+padding:16px;
+color:#ccc;
+}
+
+@media(max-width:760px){
+.navbar{
+flex-direction:column;
+align-items:flex-start;
+}
+
+.nav-links{
+width:100%;
+gap:12px;
+flex-wrap:wrap;
+}
+
+.hero{
+min-height:62vh;
+}
+
+.section-title{
+display:block;
+}
+
+.section-title p{
+margin-top:8px;
+}
+
+.footer-grid{
+grid-template-columns:1fr;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<nav class="navbar">
+<a class="logo" href="index.html"><span class="logo-mark">FC</span>FurniCraft</a>
+<ul class="nav-links">
+<li><a class="active" href="index.html">Home</a></li>
+<li><a href="shop.html">Shop</a></li>
+<li><a href="categories.html">Categories</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<section class="hero">
+<div class="hero-content">
+<h1>Modern furniture for beautiful everyday living</h1>
+<p>Shop sofas, chairs, tables, lamps, mirrors, and wardrobes designed to make your home feel complete.</p>
+<a class="btn" href="shop.html">Shop Now</a>
+</div>
+</section>
+
+<section class="section">
+<div class="section-title">
+<div>
+<h2>Popular Categories</h2>
+<p>Find furniture and decor pieces for every room in your home.</p>
+</div>
+<a class="btn" href="categories.html">View All</a>
+</div>
+<div class="categories">
+<article class="category-card">
+<img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600" alt="Sofa">
+<div><h3>Sofas</h3><p>Comfortable living room seating.</p></div>
+</article>
+<article class="category-card">
+<img src="https://images.unsplash.com/photo-1519947486511-46149fa0a254?w=600" alt="Chair">
+<div><h3>Chairs</h3><p>Accent and dining chairs.</p></div>
+</article>
+<article class="category-card">
+<img src="https://images.unsplash.com/photo-1604578762246-41134e37f9cc?w=600" alt="Table">
+<div><h3>Tables</h3><p>Dining and center tables.</p></div>
+</article>
+<article class="category-card">
+<img src="https://images.unsplash.com/photo-1585412727339-54e4bae3bbf9?w=600" alt="Mirror">
+<div><h3>Mirrors</h3><p>Wall and dressing mirrors.</p></div>
+</article>
+<article class="category-card">
+<img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=600" alt="Wardrobe">
+<div><h3>Wardrobes</h3><p>Smart bedroom storage.</p></div>
+</article>
+<article class="category-card">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600" alt="Bed">
+<div><h3>Beds</h3><p>Comfortable bedroom furniture.</p></div>
+</article>
+<article class="category-card">
+<img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=600" alt="Bookshelf">
+<div><h3>Bookshelves</h3><p>Storage for books and decor.</p></div>
+</article>
+</div>
+</section>
+
+<section class="feature-band">
+<div class="features">
+<div class="feature"><h3>Premium Quality</h3><p>Durable materials and fine finishing.</p></div>
+<div class="feature"><h3>Fast Delivery</h3><p>Reliable shipping across major cities.</p></div>
+<div class="feature"><h3>10 Days Exchange</h3><p>Easy exchange within 10 days of delivery.</p></div>
+<div class="feature"><h3>Easy Support</h3><p>Friendly help before and after purchase.</p></div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="footer-grid">
+<div>
+<h2>FurniCraft</h2>
+</div>
+<div>
+<h3>Company</h3>
+<a href="categories.html">About Us</a>
+<a href="contact.html">Careers</a>
+</div>
+<div>
+<h3>Shop</h3>
+<a href="shop.html">All Products</a>
+<a href="categories.html">Categories</a>
+</div>
+<div>
+<h3>Support</h3>
+<a href="contact.html">Contact</a>
+<a href="contact.html">FAQ</a>
+</div>
+</div>
+<div class="copyright">Copyright 2026 FurniCraft. All rights reserved.</div>
+</footer>
+</body>
+</html>
